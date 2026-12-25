@@ -31,3 +31,5 @@ bézier stroke, ring, rounded box), hand-drawn 5x7 block font, 2x
 supersampling with box downsample, hand-rolled PNG encoder
 (CRC32 + node:zlib deflate). Deterministic — same bytes every run.
 600x800, ~32 KB, far under the 1 MiB / 1024x1024 gate.
+
+Validated locally before submission.
